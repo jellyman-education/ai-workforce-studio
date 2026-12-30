@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "ai-workforce",
+  "category": "AI & Automation",
+  "name": "AI Workforce Studio",
+  "icon": "✳",
+  "tagline": "Design a practical AI workforce around your business needs.",
+  "purpose": "Build a blueprint for how AI agents could support a business. Profile the organisation using guided settings and context, then explore an organisational structure, agent responsibilities, cross-division workflows, approval checkpoints and a practical implementation plan.",
+  "features": [
+    "Nine business-profile settings plus additional context",
+    "Organisational chart and editable agent directory",
+    "Cross-division workflows and human approvals",
+    "Business plan and 90-day implementation roadmap",
+    "ZIP export with Markdown and JSON assets"
+  ],
+  "steps": [
+    [
+      "Describe the business",
+      "Choose the industry, organisation profile and other relevant business settings."
+    ],
+    [
+      "Generate the blueprint",
+      "Review the proposed structure and the roles within each division."
+    ],
+    [
+      "Review agent responsibilities",
+      "Adjust the suggested agent directory to reflect your actual business needs."
+    ],
+    [
+      "Plan workflows",
+      "Identify hand-offs between teams and where humans must review or approve outputs."
+    ],
+    [
+      "Export and prioritise",
+      "Download the blueprint and use the roadmap to decide which workflow to implement first."
+    ]
+  ],
+  "repository": "https://github.com/jellyman-education/ai-workforce-studio",
+  "launchUrl": "https://jellyman-education.github.io/ai-workforce-studio/",
+  "version": null,
+  "releaseNote": "Live site verified 30 December 2026",
+  "audience": "Small business owners, AI enthusiasts, analysts and automation designers.",
+  "why": "A workforce blueprint helps separate valuable automation opportunities from unnecessary complexity, and makes human oversight explicit.",
+  "requirements": "A modern browser. The app uses deterministic templates rather than an LLM; it does not deploy or run AI agents.",
+  "examples": [
+    [
+      "Education business",
+      "A solo course creator wants help with marketing, course creation and administration.",
+      "Profile the business and identify useful agent roles, then prioritise workflows such as content planning and student enquiries.",
+      "An AI workforce blueprint with responsibilities and human review points."
+    ],
+    [
+      "Marketing analytics team",
+      "A small team wants a consistent workflow for campaign reporting.",
+      "Review the proposed roles, define hand-offs from data preparation to reporting, and retain analyst approval for recommendations.",
+      "A structured automation plan with clear ownership and controls."
+    ]
+  ],
+  "tips": [
+    "Start with a single high-value workflow before scaling the workforce.",
+    "Do not treat a suggested agent as a fully deployed automation.",
+    "Retain human approval for sensitive or consequential decisions."
+  ],
+  "screenshots": [
+    {
+      "title": "Workforce overview",
+      "description": "Explore the generated organisational blueprint.",
+      "image": "screenshots/screenshot-01.jpg",
+      "assetId": "ai-workforce-1"
+    },
+    {
+      "title": "Business profiler",
+      "description": "Provide context for the type and size of business.",
+      "image": "screenshots/screenshot-02.jpg",
+      "assetId": "ai-workforce-2"
+    },
+    {
+      "title": "Workflow designer",
+      "description": "Review cross-division processes and approval checkpoints.",
+      "image": "screenshots/screenshot-03.jpg",
+      "assetId": "ai-workforce-3"
+    },
+    {
+      "title": "Agent directory",
+      "description": "Explore agent roles and responsibilities.",
+      "image": "screenshots/screenshot-04.jpg",
+      "assetId": "ai-workforce-4"
+    }
+  ]
+}
