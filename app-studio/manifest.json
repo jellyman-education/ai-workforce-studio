@@ -85,6 +85,42 @@
       "description": "Explore agent roles and responsibilities.",
       "image": "screenshots/screenshot-04.jpg",
       "assetId": "ai-workforce-4"
+    },
+    {
+      "title": "Organisation chart",
+      "description": "View the human-led hierarchy and all specialist divisions.",
+      "image": "screenshots/screenshot-05.jpg",
+      "assetId": "ai-workforce-5"
+    },
+    {
+      "title": "Agent role details",
+      "description": "Inspect an agent’s mission, expertise, responsibilities and approval boundaries.",
+      "image": "screenshots/screenshot-06.jpg",
+      "assetId": "ai-workforce-6"
+    },
+    {
+      "title": "Business strategy",
+      "description": "Review the generated business plan and operating model.",
+      "image": "screenshots/screenshot-07.jpg",
+      "assetId": "ai-workforce-7"
+    },
+    {
+      "title": "90-day implementation roadmap",
+      "description": "Work through staged implementation activities and track progress.",
+      "image": "screenshots/screenshot-08.jpg",
+      "assetId": "ai-workforce-8"
+    },
+    {
+      "title": "Workforce export kit",
+      "description": "Export role instructions, plans, workflows and configuration files.",
+      "image": "screenshots/screenshot-09.jpg",
+      "assetId": "ai-workforce-9"
+    },
+    {
+      "title": "Customise an agent",
+      "description": "Edit role title, mission, responsibilities, tools and KPIs in the corporate interface.",
+      "image": "screenshots/screenshot-10.jpg",
+      "assetId": "ai-workforce-10"
     }
   ]
 }
